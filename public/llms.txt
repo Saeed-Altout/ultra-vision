@@ -1,0 +1,36 @@
+# Ultra Vision — Authorized Samsung Ultrasound Distributor (Syria)
+
+> Ultra Vision (ألترا فيجن) is a medical-imaging company in Syria specialising in diagnostic ultrasound (echo) systems from Samsung Healthcare / Samsung Medison. We provide consultation, sales, on-site installation, clinical application training, preventive and corrective maintenance, and genuine Samsung spare parts & transducers.
+
+## Key Pages
+- Home (Arabic default): /
+- Home (English): /en
+- Ultrasound Systems Catalog: /products (/en/products)
+- Samsung AI & Imaging Technologies: /technology (/en/technology)
+- Clinical Specialties: /solutions (/en/solutions)
+- After-Sales Services & Support: /services (/en/services)
+- About Ultra Vision: /about (/en/about)
+- Request a Demo or Quotation: /request-demo (/en/request-demo)
+- Contact Us: /contact (/en/contact)
+
+## Samsung Ultrasound Systems Available
+- Samsung V5 (/products/v5): Women's health & general imaging with Crystal Architecture™ and Live ViewAssist™.
+- Samsung HERA Z20 (/products/hera-z20): Flagship women's health and maternal-fetal medicine ultrasound with 2nd-gen Crystal Architecture™ and Live ViewAssist™.
+- Samsung HERA W10 Elite (/products/hera-w10-elite): Premium OB/GYN platform with CrystalLive™, MV-Flow™, ShadowHDR™, BiometryAssist™ and Realistic Vue™.
+- Samsung V8 (/products/v8): High-performance multi-specialty system with Crystal Architecture™, NerveTrack™ and S-Shearwave Imaging™.
+- Samsung V7 (/products/v7): High-throughput automated ultrasound for busy OB/GYN and general imaging practices.
+- Samsung V6 (/products/v6): Compact cart-based ultrasound for women's health, general imaging and urology.
+- Samsung RS85 Prestige (/products/rs85-prestige): Premium radiology platform with S-Vue™ transducers, S-Fusion™ (CT/MR fusion) and S-Shearwave Imaging™.
+- Samsung HS40 (/products/hs40): Practical, cost-effective routine ultrasound for everyday clinics.
+- Samsung HM70 EVO (/products/hm70-evo): Hand-carried portable ultrasound for point-of-care, emergency, ICU and anesthesia.
+
+## Core Samsung Technologies
+- Crystal Architecture™ (CrystalBeam™ + CrystalLive™ + S-Vue™)
+- Live ViewAssist™ (real-time deep-learning view recognition & measurement)
+- BiometryAssist™ (one-click fetal biometry)
+- NerveTrack™ (real-time nerve location for regional blocks)
+- S-Shearwave Imaging™ (non-invasive tissue stiffness quantification)
+- MV-Flow™ (microvascular slow-flow imaging)
+
+## Disclaimer
+Feature availability varies by system configuration, software version and local regulatory approval. Samsung, HERA, Crystal Architecture, Live ViewAssist, BiometryAssist, NerveTrack, S-Shearwave and MV-Flow are trademarks of Samsung Electronics / Samsung Medison.

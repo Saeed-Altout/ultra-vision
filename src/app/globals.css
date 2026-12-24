@@ -1,0 +1,293 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Ultra Vision design tokens — extracted from the Samsung V5 campaign artwork
+ * (public/brand/reference-v5-ad.jpg):
+ *   Samsung Royal Blue  #1A3FD1  → --primary
+ *   Deep Navy           #0A1A5C  → --navy / dark background
+ *   Scan Cyan           #29B6F6  → --accent / glow
+ *   Ice White           #F4F7FD  → --background (light)
+ */
+:root {
+  --radius: 0.875rem;
+
+  --background: oklch(0.985 0.006 255);
+  --foreground: oklch(0.22 0.07 265);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.07 265);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.07 265);
+  --primary: oklch(0.47 0.22 264);
+  --primary-foreground: oklch(0.985 0.005 255);
+  --secondary: oklch(0.95 0.02 255);
+  --secondary-foreground: oklch(0.3 0.12 265);
+  --muted: oklch(0.955 0.012 255);
+  --muted-foreground: oklch(0.5 0.04 262);
+  --accent: oklch(0.74 0.14 232);
+  --accent-foreground: oklch(0.2 0.08 265);
+  --destructive: oklch(0.58 0.22 27);
+  --border: oklch(0.9 0.02 258);
+  --input: oklch(0.9 0.02 258);
+  --ring: oklch(0.6 0.18 255);
+
+  --navy: oklch(0.26 0.13 267);
+  --glow: oklch(0.74 0.14 232);
+  --glow-strength: 0;
+
+  --chart-1: oklch(0.47 0.22 264);
+  --chart-2: oklch(0.74 0.14 232);
+  --chart-3: oklch(0.6 0.18 255);
+  --chart-4: oklch(0.35 0.15 266);
+  --chart-5: oklch(0.85 0.08 230);
+}
+
+.dark {
+  --background: oklch(0.13 0.04 268);
+  --foreground: oklch(0.96 0.01 255);
+  --card: oklch(0.17 0.05 267);
+  --card-foreground: oklch(0.96 0.01 255);
+  --popover: oklch(0.17 0.05 267);
+  --popover-foreground: oklch(0.96 0.01 255);
+  --primary: oklch(0.62 0.2 260);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.22 0.06 266);
+  --secondary-foreground: oklch(0.93 0.02 255);
+  --muted: oklch(0.21 0.05 266);
+  --muted-foreground: oklch(0.72 0.04 258);
+  --accent: oklch(0.78 0.14 228);
+  --accent-foreground: oklch(0.15 0.05 266);
+  --destructive: oklch(0.65 0.2 25);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 14%);
+  --ring: oklch(0.7 0.16 240);
+
+  --navy: oklch(0.2 0.1 267);
+  --glow: oklch(0.78 0.15 228);
+  --glow-strength: 1;
+}
+
+@theme inline {
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-heading), var(--font-body), ui-sans-serif, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-navy: var(--navy);
+  --color-glow: var(--glow);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 10px);
+
+  --animate-marquee: marquee var(--marquee-duration, 40s) linear infinite;
+  --animate-marquee-reverse: marquee-reverse var(--marquee-duration, 40s) linear infinite;
+  --animate-scan: scan 3.2s ease-in-out infinite;
+  --animate-pulse-ring: pulse-ring 2.4s cubic-bezier(0.2, 0.6, 0.4, 1) infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-shimmer: shimmer 2.8s linear infinite;
+  --animate-spin-slow: spin 14s linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(calc(-50% - var(--marquee-gap, 2rem) / 2));
+    }
+  }
+  @keyframes marquee-reverse {
+    from {
+      transform: translateX(calc(-50% - var(--marquee-gap, 2rem) / 2));
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+  @keyframes scan {
+    0%,
+    100% {
+      transform: rotate(-28deg);
+    }
+    50% {
+      transform: rotate(28deg);
+    }
+  }
+  @keyframes pulse-ring {
+    0% {
+      transform: scale(0.6);
+      opacity: 0.7;
+    }
+    100% {
+      transform: scale(1.8);
+      opacity: 0;
+    }
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-12px);
+    }
+  }
+  @keyframes shimmer {
+    from {
+      background-position: 200% 0;
+    }
+    to {
+      background-position: -200% 0;
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight text-balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    @apply bg-primary/20 text-foreground;
+  }
+  [dir="rtl"] .rtl-flip {
+    transform: scaleX(-1);
+  }
+}
+
+/* ---------- Reusable visual utilities ---------- */
+@utility container-page {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+@utility text-gradient {
+  @apply bg-clip-text text-transparent;
+  background-image: linear-gradient(
+    100deg,
+    var(--primary) 10%,
+    var(--accent) 55%,
+    var(--primary) 90%
+  );
+  background-size: 200% auto;
+}
+
+@utility bg-grid {
+  background-image:
+    linear-gradient(
+      to right,
+      color-mix(in oklch, var(--foreground) 6%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in oklch, var(--foreground) 6%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 44px 44px;
+}
+
+@utility bg-dots {
+  background-image: radial-gradient(
+    color-mix(in oklch, var(--primary) 22%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 18px 18px;
+}
+
+@utility mask-fade-y {
+  mask-image: linear-gradient(to bottom, transparent, black 15%, black 85%, transparent);
+}
+
+@utility mask-fade-x {
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+@utility mask-radial {
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+}
+
+/* Glow — visible only in dark mode (driven by --glow-strength) */
+@utility glow {
+  box-shadow:
+    0 0 0 1px color-mix(in oklch, var(--glow) calc(var(--glow-strength) * 25%), transparent),
+    0 0 40px -8px color-mix(in oklch, var(--glow) calc(var(--glow-strength) * 55%), transparent);
+}
+
+@utility glow-text {
+  text-shadow: 0 0 28px
+    color-mix(in oklch, var(--glow) calc(var(--glow-strength) * 60%), transparent);
+}
+
+@utility glass {
+  @apply border border-white/40 bg-white/60 backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.04];
+}
+
+/* Theme switch: circular reveal (View Transitions API) */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-new(root) {
+  animation: theme-reveal 0.6s cubic-bezier(0.65, 0, 0.35, 1);
+}
+@keyframes theme-reveal {
+  from {
+    clip-path: circle(0 at var(--vt-x, 50%) var(--vt-y, 0));
+  }
+  to {
+    clip-path: circle(var(--vt-r, 150%) at var(--vt-x, 50%) var(--vt-y, 0));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

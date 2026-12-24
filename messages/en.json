@@ -1,0 +1,430 @@
+{
+  "Metadata": {
+    "title": "Ultra Vision | Authorized Samsung Ultrasound Distributor in Syria",
+    "titleTemplate": "%s | Ultra Vision",
+    "description": "Ultra Vision is the authorized distributor of Samsung Healthcare ultrasound systems in Syria — sales, installation, clinical application training, maintenance and genuine spare parts for HERA, V, RS and HM series.",
+    "keywords": "Samsung ultrasound, Samsung Medison, ultrasound Syria, echo machine Damascus, HERA Z20, Samsung V5, V8, RS85 Prestige, HM70 EVO, OB/GYN ultrasound"
+  },
+  "Nav": {
+    "home": "Home",
+    "products": "Systems",
+    "technology": "Technology",
+    "solutions": "Specialties",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "demo": "Request a demo",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "language": "العربية",
+    "theme": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "Common": {
+    "learnMore": "Learn more",
+    "viewAll": "View all",
+    "viewDetails": "Details",
+    "new": "New",
+    "featured": "Featured",
+    "authorized": "Authorized distributor",
+    "backHome": "Back to home",
+    "close": "Close",
+    "samsungHealthcare": "Samsung Healthcare",
+    "disclaimer": "Feature availability varies by configuration, software version and local regulatory approval. All trademarks belong to their respective owners.",
+    "lastUpdated": "Last updated"
+  },
+  "Hero": {
+    "badge": "Authorized Samsung Healthcare distributor",
+    "titleA": "Clearer vision.",
+    "titleB": "Sharper diagnosis.",
+    "subtitle": "We bring Syria's doctors and hospitals the latest AI-powered Samsung ultrasound systems — backed by local installation, training and service from certified engineers.",
+    "ctaPrimary": "Request a demo",
+    "ctaSecondary": "Explore systems",
+    "trust1": "Genuine systems, distributor warranty",
+    "trust2": "Clinical application training",
+    "trust3": "Local service & spare parts",
+    "screenLabel": "Live ViewAssist™ · TTP plane",
+    "scanning": "Scanning",
+    "detected": "Plane detected"
+  },
+  "Marquee": {
+    "label": "Samsung technologies and systems we provide"
+  },
+  "Stats": {
+    "title": "Numbers that speak reliability",
+    "items": [
+      { "value": 1985, "suffix": "", "label": "Samsung Medison founded" },
+      { "value": 100, "suffix": "+", "label": "Countries using its systems" },
+      { "value": 9, "suffix": "", "label": "Ultrasound systems available" },
+      { "value": 3, "suffix": "", "label": "Core clinical categories" }
+    ]
+  },
+  "Spotlight": {
+    "eyebrow": "New · Samsung V5",
+    "title": "Want to finish every scan in less time?",
+    "subtitle": "The answer is Live ViewAssist™ on Samsung systems — AI that recognises anatomical planes, saves images and takes measurements automatically.",
+    "points": [
+      { "title": "Faster imaging", "body": "Complete exams in less time" },
+      { "title": "Measurements in seconds", "body": "Accurate, automatic results" },
+      { "title": "Automatic image save", "body": "No button press needed" },
+      { "title": "Anatomical plane evaluation", "body": "Clear and precise with Guide Line" }
+    ],
+    "cta": "Discover Samsung V5",
+    "tagline": "Higher accuracy · Greater speed · Easier experience"
+  },
+  "ProductsSection": {
+    "eyebrow": "Portfolio",
+    "title": "An ultrasound system for every specialty and budget",
+    "subtitle": "From flagship maternal-fetal platforms to portable units for the emergency department.",
+    "all": "All",
+    "addToQuote": "Add to quote",
+    "inQuote": "In quote",
+    "empty": "No systems in this category."
+  },
+  "ProductPage": {
+    "overview": "Overview",
+    "highlights": "Key highlights",
+    "applications": "Clinical applications",
+    "technologies": "Built-in technologies",
+    "requestQuote": "Request a quote",
+    "requestDemo": "Book a demo",
+    "related": "Related systems",
+    "official": "Official Samsung page",
+    "category": "Category",
+    "series": "Series"
+  },
+  "TechSection": {
+    "eyebrow": "The intelligence behind the image",
+    "title": "Samsung technologies that change how you scan",
+    "subtitle": "AI and image-processing tools that cut repetitive steps and raise diagnostic confidence."
+  },
+  "Specialties": {
+    "eyebrow": "Specialties",
+    "title": "Solutions designed for every department",
+    "subtitle": "We help you choose the right system, transducers and software for the way you work.",
+    "items": [
+      {
+        "id": "womens-health",
+        "title": "Women's health & obstetrics",
+        "body": "Routine and advanced pregnancy scans, fetal echo, gynecology and fertility.",
+        "models": "HERA Z20 · HERA W10 Elite · V5 · V6"
+      },
+      {
+        "id": "radiology",
+        "title": "Radiology & general imaging",
+        "body": "Abdomen, liver and kidneys, breast and thyroid — with elastography and fusion.",
+        "models": "RS85 Prestige · V8 · V7"
+      },
+      {
+        "id": "cardio",
+        "title": "Cardiac & vascular",
+        "body": "Vascular assessment and blood-flow imaging with high microvascular sensitivity.",
+        "models": "V8 · RS85 Prestige"
+      },
+      {
+        "id": "msk",
+        "title": "MSK & anesthesia",
+        "body": "Real-time nerve detection for regional blocks and joint exams.",
+        "models": "V8 · HM70 EVO"
+      },
+      {
+        "id": "urology",
+        "title": "Urology",
+        "body": "Prostate, kidney and bladder exams with dedicated presets.",
+        "models": "V6 · V7"
+      },
+      {
+        "id": "poc",
+        "title": "Emergency & critical care",
+        "body": "Fast bedside assessment with battery-powered portable systems.",
+        "models": "HM70 EVO"
+      }
+    ]
+  },
+  "ServicesSection": {
+    "eyebrow": "After-sales",
+    "title": "A partner for the entire life of your system",
+    "subtitle": "Buying the system is only the beginning. Our team supports you from needs assessment to preventive maintenance.",
+    "items": [
+      {
+        "icon": "clipboard",
+        "title": "Consultation & selection",
+        "body": "We study your clinical needs and budget to recommend the right system and probes."
+      },
+      {
+        "icon": "truck",
+        "title": "Supply & installation",
+        "body": "Genuine systems delivered, installed and commissioned on-site by trained engineers."
+      },
+      {
+        "icon": "graduation",
+        "title": "Application training",
+        "body": "Clinical training for doctors and sonographers on the system and its AI tools."
+      },
+      {
+        "icon": "wrench",
+        "title": "Preventive & corrective service",
+        "body": "Preventive maintenance plans and fast response to minimise downtime."
+      },
+      {
+        "icon": "package",
+        "title": "Genuine parts & probes",
+        "body": "Original Samsung spare parts and transducers."
+      },
+      {
+        "icon": "refresh",
+        "title": "Software updates",
+        "body": "We track available updates and upgrades to keep your system at its best."
+      }
+    ]
+  },
+  "Process": {
+    "eyebrow": "How we work",
+    "title": "From first enquiry to first scan",
+    "steps": [
+      {
+        "title": "Get in touch",
+        "body": "Tell us your specialty and needs via the form or WhatsApp."
+      },
+      { "title": "Live demo", "body": "Try the system hands-on at your clinic or our office." },
+      {
+        "title": "Tailored quote",
+        "body": "A clear proposal covering system, probes and service."
+      },
+      {
+        "title": "Install & train",
+        "body": "We install, train your team and stay on hand for support."
+      }
+    ]
+  },
+  "Why": {
+    "eyebrow": "Why Ultra Vision",
+    "title": "Local expertise, global standards",
+    "items": [
+      {
+        "title": "Authorized channel",
+        "body": "Genuine systems through official channels with a clear warranty."
+      },
+      { "title": "Trained engineers", "body": "A technical team trained on Samsung systems." },
+      {
+        "title": "Arabic-first support",
+        "body": "Communication and training in your language, on your schedule."
+      },
+      {
+        "title": "Flexible solutions",
+        "body": "Options for small clinics and large hospitals alike."
+      }
+    ]
+  },
+  "Faq": {
+    "eyebrow": "FAQ",
+    "title": "Quick answers to your questions",
+    "items": [
+      {
+        "q": "Is Ultra Vision an authorized Samsung medical distributor?",
+        "a": "Yes. Ultra Vision specialises in Samsung Healthcare ultrasound systems and provides sales, installation, training and service in Syria."
+      },
+      {
+        "q": "Which Samsung ultrasound is best for an OB/GYN clinic?",
+        "a": "It depends on workload and exam types. For advanced scans and maternal-fetal medicine, HERA Z20 and HERA W10 Elite are the top choice, while V5 and V6 offer an excellent balance of performance and cost with AI tools."
+      },
+      {
+        "q": "What is Live ViewAssist™?",
+        "a": "A Samsung AI tool that works while you scan — it recognises standard anatomical views, labels structures, saves images and initiates measurements automatically, shortening exam time."
+      },
+      {
+        "q": "Do you offer a demo before purchase?",
+        "a": "Yes. Book a demo from the \"Request a demo\" page and our team will contact you to arrange the time and place."
+      },
+      {
+        "q": "Does the purchase include training and maintenance?",
+        "a": "We provide application training at installation and offer preventive maintenance plans and genuine spare parts. Warranty and service details are specified in your quotation."
+      },
+      {
+        "q": "How do I get a quotation?",
+        "a": "Add the systems you're interested in to your quote list from the Systems page and submit the form, or contact us directly by phone or WhatsApp."
+      }
+    ]
+  },
+  "Cta": {
+    "title": "Ready to see the difference yourself?",
+    "subtitle": "Book a free demo and one of our specialists will contact you within one business day.",
+    "primary": "Book a demo",
+    "secondary": "Chat on WhatsApp"
+  },
+  "Footer": {
+    "about": "Ultra Vision specialises in Samsung Healthcare ultrasound systems, serving hospitals, imaging centres and clinics across Syria.",
+    "quickLinks": "Quick links",
+    "productsTitle": "Systems",
+    "contactTitle": "Contact",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "rights": "All rights reserved.",
+    "trademark": "Samsung, HERA, Crystal Architecture and Live ViewAssist are trademarks of Samsung Electronics / Samsung Medison.",
+    "newsletter": "Newsletter",
+    "newsletterDesc": "New systems and training workshops.",
+    "subscribe": "Subscribe"
+  },
+  "About": {
+    "metaTitle": "About us",
+    "metaDescription": "Meet Ultra Vision, the Samsung ultrasound specialist in Syria — our mission and values.",
+    "eyebrow": "About us",
+    "title": "Bringing the latest imaging technology to every doctor in Syria",
+    "intro": "Ultra Vision specialises in Samsung Healthcare ultrasound systems. We believe image quality drives the quality of medical decisions, so we choose the right system with each customer and support them with training and technical service.",
+    "missionTitle": "Our mission",
+    "mission": "Enable doctors and healthcare facilities to access reliable, AI-powered ultrasound systems, with after-sales service that keeps them running.",
+    "visionTitle": "Our vision",
+    "vision": "To be the first-choice ultrasound partner for every healthcare facility in Syria.",
+    "valuesTitle": "Our values",
+    "values": [
+      { "title": "Authenticity", "body": "Only genuine systems and parts." },
+      { "title": "Transparency", "body": "Clear quotes, no surprises." },
+      { "title": "Commitment", "body": "We keep our installation and service dates." },
+      { "title": "Knowledge", "body": "Continuous training for our team and customers." }
+    ],
+    "samsungTitle": "About Samsung Medison",
+    "samsung": "Samsung Medison, an affiliate of Samsung Electronics, was founded in 1985 and specialises in diagnostic ultrasound systems used in more than 100 countries worldwide."
+  },
+  "Contact": {
+    "metaTitle": "Contact us",
+    "metaDescription": "Contact Ultra Vision about Samsung ultrasound systems, quotations, service and training.",
+    "eyebrow": "Contact us",
+    "title": "We're here to answer your questions",
+    "subtitle": "Send us a message and a specialist will get back to you shortly.",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "address": "Address",
+    "hours": "Working hours",
+    "openMap": "Open map"
+  },
+  "Demo": {
+    "metaTitle": "Request a demo or quote",
+    "metaDescription": "Book a free Samsung ultrasound demo or request a tailored quotation from Ultra Vision.",
+    "eyebrow": "Demo & quotation",
+    "title": "Try the system before you decide",
+    "subtitle": "Three simple steps and we'll contact you to schedule.",
+    "steps": ["Facility", "Needs", "Contact"],
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit request",
+    "selectedProducts": "Selected systems",
+    "noneSelected": "No systems selected yet — you can pick them below.",
+    "successTitle": "Request received",
+    "successBody": "Thank you! Our team will contact you within one business day.",
+    "another": "Send another request"
+  },
+  "Forms": {
+    "name": "Full name",
+    "namePh": "Dr. John ...",
+    "email": "Email",
+    "emailPh": "name@example.com",
+    "phone": "Phone number",
+    "phonePh": "+963 9xx xxx xxx",
+    "organization": "Facility name",
+    "organizationPh": "Hospital / centre / clinic",
+    "orgType": "Facility type",
+    "orgTypes": {
+      "hospital": "Hospital",
+      "center": "Imaging centre",
+      "clinic": "Private clinic",
+      "university": "University / teaching",
+      "other": "Other"
+    },
+    "city": "City",
+    "cityPh": "Damascus",
+    "specialty": "Specialty",
+    "specialties": {
+      "obgyn": "OB/GYN",
+      "radiology": "Radiology",
+      "cardiology": "Cardiology",
+      "urology": "Urology",
+      "emergency": "Emergency",
+      "msk": "MSK & anesthesia",
+      "general": "General"
+    },
+    "requestType": "Request type",
+    "requestTypes": { "demo": "Demo", "quote": "Quotation", "both": "Both" },
+    "subject": "Subject",
+    "subjects": {
+      "sales": "Sales enquiry",
+      "service": "Service & support",
+      "training": "Training",
+      "other": "Other"
+    },
+    "message": "Your message",
+    "messagePh": "How can we help?",
+    "products": "Systems of interest",
+    "timeline": "Expected purchase timeline",
+    "timelines": {
+      "now": "Within a month",
+      "quarter": "Within 3 months",
+      "year": "Within a year",
+      "exploring": "Just exploring"
+    },
+    "consent": "I agree to the privacy policy and to Ultra Vision contacting me about my request.",
+    "send": "Send",
+    "sending": "Sending...",
+    "required": "This field is required",
+    "select": "Select...",
+    "errors": {
+      "name": "Please enter at least 2 characters",
+      "email": "Please enter a valid email",
+      "phone": "Please enter a valid phone number",
+      "message": "Message must be at least 10 characters",
+      "required": "This field is required",
+      "consent": "You must agree to continue"
+    },
+    "toast": {
+      "success": "Sent successfully",
+      "successDesc": "We'll be in touch soon.",
+      "error": "Couldn't send",
+      "errorDesc": "Please try again or reach us on WhatsApp.",
+      "subscribed": "Subscribed to newsletter",
+      "addedToQuote": "Added to quote",
+      "removedFromQuote": "Removed from quote"
+    }
+  },
+  "Quote": {
+    "title": "Quote list",
+    "empty": "Your list is empty. Add systems from the Systems page.",
+    "browse": "Browse systems",
+    "remove": "Remove",
+    "clear": "Clear all",
+    "proceed": "Continue request",
+    "count": "{count, plural, =0 {No systems} one {# system} other {# systems}}"
+  },
+  "Pages": {
+    "products": {
+      "metaTitle": "Samsung Ultrasound Systems",
+      "metaDescription": "Browse Samsung ultrasound systems: HERA Z20, HERA W10 Elite, V8, V7, V6, V5, RS85 Prestige, HS40 and HM70 EVO."
+    },
+    "technology": {
+      "metaTitle": "Samsung Ultrasound Technology",
+      "metaDescription": "Discover Crystal Architecture, Live ViewAssist, BiometryAssist, NerveTrack, S-Shearwave and MV-Flow."
+    },
+    "solutions": {
+      "metaTitle": "Ultrasound Solutions by Specialty",
+      "metaDescription": "Samsung ultrasound solutions for women's health, radiology, cardiac, MSK, urology and emergency care."
+    },
+    "services": {
+      "metaTitle": "Services & Technical Support",
+      "metaDescription": "Installation, application training, maintenance and genuine Samsung spare parts from Ultra Vision."
+    },
+    "privacy": {
+      "metaTitle": "Privacy Policy",
+      "metaDescription": "How Ultra Vision collects, uses and protects your data."
+    },
+    "terms": {
+      "metaTitle": "Terms & Conditions",
+      "metaDescription": "Terms of use for the Ultra Vision website."
+    }
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "body": "Looks like this page is outside the scan field. Let's take you back home."
+  }
+}
