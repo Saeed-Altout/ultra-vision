@@ -4,8 +4,9 @@
   "private": true,
   "description": "Ultra Vision — Authorized Samsung ultrasound distributor marketing website (Next.js 16, next-intl, shadcn/ui, Tailwind v4).",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "next dev --webpack",
+    "dev:turbo": "next dev --turbopack",
+    "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
