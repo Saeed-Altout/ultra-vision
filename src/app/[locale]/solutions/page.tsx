@@ -41,4 +41,3 @@ export default async function SolutionsPage({ params }: PageProps<"/[locale]/sol
     </>
   );
 }
-

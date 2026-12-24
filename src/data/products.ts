@@ -23,7 +23,11 @@ export type Product = {
   highlights: { title: L10n; body: L10n }[];
   applications: L10n[];
   technologies: string[];
-  /** Hue shift for the generated product visual. */
+  /** Official Samsung Healthcare studio PNG stored locally in public/images/products/. */
+  image: string;
+  /** Official Samsung Healthcare product page URL. */
+  officialUrl: string;
+  /** Hue shift for the background glow stage. */
   hue: number;
 };
 
@@ -62,6 +66,8 @@ export const products: Product[] = [
     category: "womens-health",
     featured: true,
     isNew: true,
+    image: "/images/products/v5.png",
+    officialUrl: "https://www.samsunghealthcare.com/en/Product/UltrasoundSystem/WomensHealth/V5ONE",
     hue: 0,
     tagline: {
       ar: "تصوير أسرع وقياسات بثوانٍ مع Live ViewAssist™",
@@ -115,6 +121,9 @@ export const products: Product[] = [
     series: "HERA",
     category: "womens-health",
     featured: true,
+    image: "/images/products/hera-z20.png",
+    officialUrl:
+      "https://www.samsunghealthcare.com/en/Product/UltrasoundSystem/WomensHealth/HERAZ20",
     hue: 30,
     tagline: {
       ar: "القمّة في تصوير صحة المرأة وطب الأم والجنين",
@@ -173,6 +182,9 @@ export const products: Product[] = [
     name: "Samsung HERA W10 Elite",
     series: "HERA",
     category: "womens-health",
+    image: "/images/products/hera-w10-elite.png",
+    officialUrl:
+      "https://www.samsunghealthcare.com/en/Product/UltrasoundSystem/WomensHealth/HERAW10Elite",
     hue: 15,
     tagline: {
       ar: "أداء متميز لفحوصات النساء والتوليد المعقدة",
@@ -226,6 +238,9 @@ export const products: Product[] = [
     series: "V",
     category: "general-imaging",
     featured: true,
+    image: "/images/products/v8.png",
+    officialUrl:
+      "https://www.samsunghealthcare.com/en/Product/UltrasoundSystem/GeneralImaging/V8ONE",
     hue: -20,
     tagline: {
       ar: "أداء عالٍ متعدد التخصصات بلا تنازلات",
@@ -284,6 +299,9 @@ export const products: Product[] = [
     name: "Samsung V7",
     series: "V",
     category: "general-imaging",
+    image: "/images/products/v7.png",
+    officialUrl:
+      "https://www.samsunghealthcare.com/en/Product/UltrasoundSystem/GeneralImaging/V7ONE",
     hue: -10,
     tagline: {
       ar: "أتمتة ذكية لعيادات مزدحمة",
@@ -336,6 +354,8 @@ export const products: Product[] = [
     name: "Samsung V6",
     series: "V",
     category: "womens-health",
+    image: "/images/products/v6.png",
+    officialUrl: "https://www.samsunghealthcare.com/en/Product/UltrasoundSystem/WomensHealth/V6ONE",
     hue: 10,
     tagline: {
       ar: "قوة تشخيصية بحجم مدمج",
@@ -388,6 +408,9 @@ export const products: Product[] = [
     series: "RS",
     category: "general-imaging",
     featured: true,
+    image: "/images/products/rs85-prestige.png",
+    officialUrl:
+      "https://www.samsunghealthcare.com/en/Product/UltrasoundSystem/GeneralImaging/RS85prestige",
     hue: -35,
     tagline: {
       ar: "المنصة المتميزة للأشعة والتصوير التشخيصي",
@@ -446,6 +469,8 @@ export const products: Product[] = [
     name: "Samsung HS40",
     series: "HS",
     category: "general-imaging",
+    image: "/images/products/hs40.png",
+    officialUrl: "https://www.samsunghealthcare.com/en/Product/UltrasoundSystem/WomensHealth/HS40",
     hue: 20,
     tagline: {
       ar: "موثوقية يومية بتكلفة مدروسة",
@@ -497,6 +522,9 @@ export const products: Product[] = [
     name: "Samsung HM70 EVO",
     series: "HM",
     category: "point-of-care",
+    image: "/images/products/hm70-evo.png",
+    officialUrl:
+      "https://www.samsunghealthcare.com/en/Product/UltrasoundSystem/GeneralImaging/HM70EVO",
     hue: -50,
     tagline: {
       ar: "أداء الأجهزة الكبيرة في جهاز محمول",

@@ -5,7 +5,6 @@ import { CheckCircle2Icon, ExternalLinkIcon, SparklesIcon } from "lucide-react";
 
 import { routing, type Locale } from "@/i18n/routing";
 import { categories, getProduct, products } from "@/data/products";
-import { siteConfig } from "@/config/site";
 import { buildMetadata } from "@/lib/seo";
 import { Badge } from "@/components/ui/badge";
 import { GlowCard } from "@/components/motion/glow-card";
@@ -84,7 +83,7 @@ export default async function ProductDetailPage({
               <ProductActions slug={product.slug} name={product.name} />
 
               <a
-                href={siteConfig.manufacturerUrl}
+                href={product.officialUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 pt-2 text-xs font-medium text-muted-foreground hover:text-primary dark:hover:text-accent"
@@ -95,7 +94,7 @@ export default async function ProductDetailPage({
             </Reveal>
 
             <Reveal delay={0.12} className="lg:col-span-6">
-              <ProductVisual product={product} size="hero" className="shadow-2xl glow" />
+              <ProductVisual product={product} size="hero" priority className="shadow-2xl glow" />
             </Reveal>
           </div>
         </div>

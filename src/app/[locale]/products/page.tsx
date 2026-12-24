@@ -47,4 +47,3 @@ export default async function ProductsPage({ params }: PageProps<"/[locale]/prod
     </>
   );
 }
-

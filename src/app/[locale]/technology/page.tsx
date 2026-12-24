@@ -43,4 +43,3 @@ export default async function TechnologyPage({ params }: PageProps<"/[locale]/te
     </>
   );
 }
-

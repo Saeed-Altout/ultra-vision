@@ -88,7 +88,7 @@ export function productLd(product: Product, locale: Locale) {
     manufacturer: { "@type": "Organization", name: "Samsung Medison" },
     category: "Diagnostic ultrasound system",
     url: localeUrl(locale, `/products/${product.slug}`),
-    image: `${siteConfig.url}/products/${product.slug}/opengraph-image`,
+    image: `${siteConfig.url}${product.image}`,
     offers: {
       "@type": "Offer",
       availability: "https://schema.org/InStock",
