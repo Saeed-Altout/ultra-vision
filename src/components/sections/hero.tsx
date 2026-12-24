@@ -1,23 +1,43 @@
 "use client";
 
-import { useTranslations } from "next-intl";
-import { motion } from "motion/react";
-import {
-  ArrowUpRightIcon,
-  CheckCircle2Icon,
-  ShieldCheckIcon,
-  SparklesIcon,
-  ActivityIcon,
-} from "lucide-react";
+import { useEffect, useState } from "react";
+import Image from "next/image";
+import { useLocale, useTranslations } from "next-intl";
+import { AnimatePresence, motion } from "motion/react";
+import { ArrowUpRightIcon, ShieldCheckIcon, SparklesIcon, CpuIcon, LayersIcon } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
+import { products } from "@/data/products";
+import type { Locale } from "@/i18n/routing";
+import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
+const showcaseSlugs = ["hera-z20", "v5", "rs85-prestige", "hm70-evo"] as const;
+
 export function Hero() {
   const t = useTranslations("Hero");
+  const tCommon = useTranslations("Common");
+  const locale = useLocale() as Locale;
+
+  const showcase = showcaseSlugs
+    .map((slug) => products.find((p) => p.slug === slug))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
+
+  const [activeIdx, setActiveIdx] = useState(0);
+  const [paused, setPaused] = useState(false);
+
+  useEffect(() => {
+    if (paused || showcase.length <= 1) return;
+    const timer = setInterval(() => {
+      setActiveIdx((prev) => (prev + 1) % showcase.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, [paused, showcase.length]);
+
+  const current = showcase[activeIdx] ?? showcase[0]!;
 
   return (
     <section className="relative overflow-hidden pt-28 pb-20 sm:pt-36 sm:pb-28 lg:pt-40 lg:pb-32">
@@ -36,9 +56,9 @@ export function Hero() {
       />
 
       <div className="relative container-page">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-8">
+        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Copy */}
-          <div className="space-y-7 lg:col-span-7">
+          <div className="space-y-7 lg:col-span-6 xl:col-span-7">
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
@@ -103,145 +123,153 @@ export function Hero() {
             </motion.ul>
           </div>
 
-          {/* Interactive Ultrasound Live ViewAssist Stage */}
+          {/* Real Interactive Samsung Flagship Showcase Stage */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.94, y: 24 }}
+            initial={{ opacity: 0, scale: 0.95, y: 24 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
-            transition={{ duration: 0.9, delay: 0.18, ease: EASE }}
-            className="lg:col-span-5"
+            transition={{ duration: 0.85, delay: 0.15, ease: EASE }}
+            onMouseEnter={() => setPaused(true)}
+            onMouseLeave={() => setPaused(false)}
+            className="lg:col-span-6 xl:col-span-5"
           >
             <div className="relative mx-auto max-w-lg">
-              {/* Outer dark-mode glow halo */}
+              {/* Ambient studio halo */}
               <div
                 aria-hidden
-                className="pointer-events-none absolute -inset-4 rounded-[2rem] bg-gradient-to-tr from-primary/35 via-accent/30 to-primary/20 opacity-60 blur-2xl dark:opacity-90"
+                className="pointer-events-none absolute -inset-4 rounded-[2.25rem] bg-gradient-to-tr from-primary/25 via-accent/25 to-primary/15 opacity-70 blur-2xl dark:opacity-95"
               />
 
-              <div className="relative overflow-hidden rounded-3xl border border-white/20 bg-gradient-to-b from-[#0A1A5C] via-[#0B174A] to-[#070E2E] p-5 text-white shadow-2xl glow">
-                {/* Top HUD bar */}
-                <div className="flex items-center justify-between border-b border-white/10 pb-3.5">
+              <div className="relative overflow-hidden rounded-[2rem] border border-primary/15 bg-gradient-to-b from-white/90 via-secondary/50 to-white/95 p-5 shadow-2xl glow backdrop-blur-xl dark:border-white/15 dark:from-[#0C194A]/95 dark:via-[#081236]/95 dark:to-[#060C26]/95">
+                {/* Top bar */}
+                <div className="flex items-center justify-between gap-2 pb-3">
                   <div className="flex items-center gap-2">
-                    <span className="relative flex size-2.5">
-                      <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
-                      <span className="relative inline-flex size-2.5 rounded-full bg-accent" />
-                    </span>
-                    <span className="text-xs font-semibold tracking-wide text-white/90">
-                      {t("screenLabel")}
+                    <span className="size-2 rounded-full bg-primary shadow-[0_0_10px_var(--primary)] dark:bg-accent dark:shadow-[0_0_10px_var(--accent)]" />
+                    <span className="font-display text-xs font-bold tracking-[0.16em] text-muted-foreground uppercase dark:text-white/70">
+                      SAMSUNG · {current.series} SERIES
                     </span>
                   </div>
-                  <span className="rounded-full border border-accent/40 bg-accent/15 px-2.5 py-0.5 text-[11px] font-medium text-accent">
-                    {t("scanning")}
-                  </span>
-                </div>
-
-                {/* Live animated ultrasound sector SVG */}
-                <div className="relative my-4 flex aspect-[4/3] items-center justify-center overflow-hidden rounded-2xl border border-white/10 bg-[#050A22]">
-                  <svg viewBox="0 0 360 270" className="h-full w-full" aria-hidden>
-                    <defs>
-                      <radialGradient id="hero-sector" cx="0.5" cy="0.08" r="0.88">
-                        <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.55" />
-                        <stop offset="50%" stopColor="#1A3FD1" stopOpacity="0.28" />
-                        <stop offset="100%" stopColor="#050A22" stopOpacity="0.02" />
-                      </radialGradient>
-                      <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
-                        <stop offset="0%" stopColor="#38BDF8" stopOpacity="0" />
-                        <stop offset="50%" stopColor="#38BDF8" stopOpacity="0.85" />
-                        <stop offset="100%" stopColor="#38BDF8" stopOpacity="0" />
-                      </linearGradient>
-                    </defs>
-
-                    {/* Depth rings */}
-                    {[65, 115, 165, 215].map((r) => (
-                      <circle
-                        key={r}
-                        cx="180"
-                        cy="24"
-                        r={r}
-                        fill="none"
-                        stroke="white"
-                        strokeOpacity="0.07"
-                        strokeDasharray="4 4"
-                      />
-                    ))}
-
-                    {/* Ultrasound cone */}
-                    <path d="M180 24 L42 232 A245 245 0 0 0 318 232 Z" fill="url(#hero-sector)" />
-
-                    {/* Anatomical reference oval (TTP Guide Line) */}
-                    <ellipse
-                      cx="180"
-                      cy="148"
-                      rx="66"
-                      ry="50"
-                      fill="#0E1D56"
-                      fillOpacity="0.5"
-                      stroke="#38BDF8"
-                      strokeWidth="1.5"
-                      strokeDasharray="6 4"
-                    />
-                    <line
-                      x1="120"
-                      y1="148"
-                      x2="240"
-                      y2="148"
-                      stroke="#38BDF8"
-                      strokeOpacity="0.6"
-                      strokeWidth="1"
-                    />
-                    <ellipse
-                      cx="180"
-                      cy="148"
-                      rx="26"
-                      ry="16"
-                      fill="none"
-                      stroke="#7DD3FC"
-                      strokeOpacity="0.7"
-                      strokeWidth="1.2"
-                    />
-
-                    {/* Crosshair calipers */}
-                    <circle cx="114" cy="148" r="3.5" fill="#38BDF8" />
-                    <circle cx="246" cy="148" r="3.5" fill="#38BDF8" />
-                    <circle cx="180" cy="98" r="3.5" fill="#38BDF8" />
-                    <circle cx="180" cy="198" r="3.5" fill="#38BDF8" />
-
-                    {/* Animated scan beam */}
-                    <g className="origin-[180px_24px] animate-scan">
-                      <polygon points="180,24 166,245 194,245" fill="url(#sweep)" opacity="0.32" />
-                      <line x1="180" y1="24" x2="180" y2="245" stroke="#38BDF8" strokeWidth="1.5" />
-                    </g>
-                  </svg>
-
-                  {/* Floating AI detection chip */}
-                  <div className="absolute start-3 bottom-3 flex animate-float items-center gap-2 rounded-xl border border-accent/40 bg-[#07113A]/90 px-3 py-2 text-xs backdrop-blur-md">
-                    <CheckCircle2Icon className="size-4 text-accent" />
-                    <span className="font-semibold text-white">{t("detected")}</span>
-                  </div>
-
-                  {/* Depth scale */}
-                  <div
-                    dir="ltr"
-                    className="absolute end-3 top-3 flex flex-col items-end gap-1 font-mono text-[10px] text-white/55"
+                  <Link
+                    href={`/products/${current.slug}`}
+                    className="inline-flex items-center gap-1 rounded-full border border-border/80 bg-background/80 px-3 py-1 text-xs font-semibold text-foreground transition-colors hover:border-primary hover:text-primary dark:border-white/15 dark:bg-white/[0.06] dark:text-white dark:hover:border-accent dark:hover:text-accent"
                   >
-                    <span>MI 0.8</span>
-                    <span>TIS 0.2</span>
-                    <span>FR 48Hz</span>
+                    {tCommon("viewDetails")}
+                    <ArrowUpRightIcon className="rtl-flip size-3.5" />
+                  </Link>
+                </div>
+
+                {/* Illuminated studio stage with real Samsung product PNG */}
+                <div className="relative flex aspect-[4/3.6] items-center justify-center overflow-hidden rounded-2xl border border-primary/10 bg-gradient-to-b from-secondary/70 via-background/80 to-secondary/50 dark:border-white/10 dark:from-[#102363]/70 dark:via-[#09153F]/85 dark:to-[#050B24]">
+                  {/* Radial studio spotlight behind the machine */}
+                  <div
+                    aria-hidden
+                    className="pointer-events-none absolute top-1/2 left-1/2 size-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-tr from-primary/20 via-accent/25 to-transparent blur-3xl dark:from-primary/45 dark:via-accent/35"
+                  />
+                  {/* Subtle studio floor reflection */}
+                  <div
+                    aria-hidden
+                    className="pointer-events-none absolute bottom-4 left-1/2 h-6 w-48 -translate-x-1/2 rounded-full bg-navy/20 blur-xl dark:bg-accent/20"
+                  />
+
+                  <AnimatePresence mode="wait">
+                    <motion.div
+                      key={current.slug}
+                      initial={{ opacity: 0, scale: 0.92, y: 14 }}
+                      animate={{ opacity: 1, scale: 1, y: 0 }}
+                      exit={{ opacity: 0, scale: 0.94, y: -10 }}
+                      transition={{ duration: 0.45, ease: EASE }}
+                      className="relative z-10 h-full w-full p-4 sm:p-5"
+                    >
+                      <Image
+                        src={current.image}
+                        alt={current.name}
+                        fill
+                        priority
+                        sizes="(max-width: 1024px) 100vw, 480px"
+                        className="object-contain object-center drop-shadow-[0_22px_32px_rgba(10,26,92,0.28)] dark:drop-shadow-[0_22px_40px_rgba(41,182,246,0.32)]"
+                      />
+                    </motion.div>
+                  </AnimatePresence>
+
+                  {/* Floating real technology badge (top-start) */}
+                  {current.technologies[0] && (
+                    <motion.div
+                      key={`tech-${current.slug}`}
+                      initial={{ opacity: 0, y: -8 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.4, delay: 0.12 }}
+                      className="absolute start-3 top-3 z-20 flex items-center gap-1.5 rounded-xl glass px-2.5 py-1.5 text-[11px] font-semibold shadow-sm"
+                    >
+                      <CpuIcon className="size-3.5 text-primary dark:text-accent" />
+                      <span dir="ltr">{current.technologies[0]}</span>
+                    </motion.div>
+                  )}
+
+                  {/* Floating specialty badge (bottom-end) */}
+                  {current.applications[0] && (
+                    <motion.div
+                      key={`app-${current.slug}`}
+                      initial={{ opacity: 0, y: 8 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.4, delay: 0.18 }}
+                      className="absolute end-3 bottom-3 z-20 flex items-center gap-1.5 rounded-xl glass px-2.5 py-1.5 text-[11px] font-semibold shadow-sm"
+                    >
+                      <LayersIcon className="size-3.5 text-primary dark:text-accent" />
+                      <span>{current.applications[0][locale]}</span>
+                    </motion.div>
+                  )}
+                </div>
+
+                {/* Active model caption */}
+                <div className="mt-4 flex items-start justify-between gap-3">
+                  <div className="min-w-0">
+                    <h2 className="font-display text-lg font-extrabold tracking-tight">
+                      {current.name}
+                    </h2>
+                    <p className="mt-0.5 line-clamp-1 text-xs text-muted-foreground">
+                      {current.tagline[locale]}
+                    </p>
                   </div>
                 </div>
 
-                {/* Bottom anatomy checklist (inspired by the V5 ad Guide Line card) */}
-                <div dir="ltr" className="grid grid-cols-2 gap-2 text-[11px]">
-                  {["Cavum septum pellucidum", "Thalami", "Sylvian fissure", "No cerebellum"].map(
-                    (label) => (
-                      <div
-                        key={label}
-                        className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.04] px-2.5 py-1.5 text-white/85"
+                {/* Interactive model switcher pills */}
+                <div
+                  role="tablist"
+                  aria-label="Featured Samsung ultrasound systems"
+                  className="mt-4 grid grid-cols-4 gap-1.5 rounded-xl bg-secondary/70 p-1 dark:bg-white/[0.04]"
+                >
+                  {showcase.map((item, idx) => {
+                    const isActive = idx === activeIdx;
+                    const shortLabel = item.name.replace(/^Samsung\s+/i, "");
+                    return (
+                      <button
+                        key={item.slug}
+                        type="button"
+                        role="tab"
+                        aria-selected={isActive}
+                        onClick={() => setActiveIdx(idx)}
+                        className={cn(
+                          "relative truncate rounded-lg px-2 py-2 text-[11px] font-bold transition-colors",
+                          isActive
+                            ? "text-primary-foreground"
+                            : "text-muted-foreground hover:text-foreground",
+                        )}
                       >
-                        <ActivityIcon className="size-3.5 shrink-0 text-accent" />
-                        <span className="truncate">{label}</span>
-                      </div>
-                    ),
-                  )}
+                        {isActive && (
+                          <motion.span
+                            layoutId="hero-model-tab"
+                            transition={{ type: "spring", stiffness: 420, damping: 32 }}
+                            className="absolute inset-0 rounded-lg bg-primary shadow-sm dark:bg-accent dark:shadow-[0_0_18px_-4px_var(--glow)]"
+                          />
+                        )}
+                        <span
+                          dir="ltr"
+                          className={cn("relative z-10", isActive && "dark:text-accent-foreground")}
+                        >
+                          {shortLabel}
+                        </span>
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
             </div>
