@@ -43,3 +43,4 @@ export default async function RequestDemoPage({ params }: PageProps<"/[locale]/r
     </>
   );
 }
+

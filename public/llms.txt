@@ -34,3 +34,4 @@
 
 ## Disclaimer
 Feature availability varies by system configuration, software version and local regulatory approval. Samsung, HERA, Crystal Architecture, Live ViewAssist, BiometryAssist, NerveTrack, S-Shearwave and MV-Flow are trademarks of Samsung Electronics / Samsung Medison.
+

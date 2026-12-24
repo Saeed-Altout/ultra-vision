@@ -43,3 +43,4 @@ export default async function ServicesPage({ params }: PageProps<"/[locale]/serv
     </>
   );
 }
+
